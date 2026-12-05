@@ -11,7 +11,7 @@ int main(){
 		
 	}
 	 2k=a/2k;
-    	a=a%2k;
+    a=a%2k;
 	1k=a/1k;
 	a=a%1k;
 	500=a/500;
