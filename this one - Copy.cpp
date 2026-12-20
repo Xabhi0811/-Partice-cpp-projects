@@ -13,7 +13,7 @@ var isValidBST = function(root) {
             return false;
         }
 
-        // Check left and right subtrees
+      
         return (
             validate(node.left, min, node.val) &&
             validate(node.right, node.val, max)
