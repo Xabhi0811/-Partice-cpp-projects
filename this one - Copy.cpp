@@ -9,7 +9,6 @@ var isValidBST = function(root) {
             return true;
         }
 
-        // Check if current node violates BST rules
         if (node.val <= min || node.val >= max) {
             return false;
         }
