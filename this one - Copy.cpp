@@ -4,7 +4,7 @@ var isValidBST = function(root) {
 
     function validate(node, min, max) {
 
-        // Base case
+      
         if (node === null) {
             return true;
         }
