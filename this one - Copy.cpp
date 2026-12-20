@@ -1,27 +1,25 @@
 #include<stdio.h>
-int main ()
-{
-	int i;
-	i=0;
-	while(n[i]!='\0')
-	{
-		printf("%c\n",n[i]);
-		i++;
-	}
-		{
-			printf("lenght=%d\n",i);
-			
-		}
 
-}
-int main ()
-	{
-		char n[20];
-		printf("enter any times ");
-		scanf("%s",n);
-		display(n);
-		return 0;
-		
-	}
-	
-}
+var isValidBST = function(root) {
+
+    function validate(node, min, max) {
+
+        // Base case
+        if (node === null) {
+            return true;
+        }
+
+        // Check if current node violates BST rules
+        if (node.val <= min || node.val >= max) {
+            return false;
+        }
+
+        // Check left and right subtrees
+        return (
+            validate(node.left, min, node.val) &&
+            validate(node.right, node.val, max)
+        );
+    }
+
+    return validate(root, -Infinity, Infinity);
+};
