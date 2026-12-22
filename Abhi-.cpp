@@ -23,6 +23,7 @@ Node* insert(Node* root, int val) {
     return root;
 }
 
+
 int findMin(Node* root) {
     if (root == nullptr) return -1;
     while (root->left != nullptr)
