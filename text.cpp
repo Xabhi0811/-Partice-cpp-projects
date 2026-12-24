@@ -11,14 +11,19 @@ int main() {
         for(int j=0; j<c; j++)
             cin >> a[i][j];
 
-    for(int i=0; i<r; i++)
-        for(int j=0; j<c; j++)
-            t[j][i] = a[i][j];
+   
+var removeDuplicates = function(nums) {
+    let k = 0;
 
-    cout << "Transpose:\n";
-    for(int i=0; i<c; i++){
-        for(int j=0; j<r; j++){
-            cout << t[i][j] << " ";
+    for (let i = 0; i < nums.length; i++) {
+
+        if (k < 2 || nums[i] !== nums[k - 2]) {
+            nums[k] = nums[i];
+            k++;
+        }
+    }
+
+    return k;
         }
         cout << endl;
     }
